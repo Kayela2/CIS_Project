@@ -31,4 +31,7 @@ WORKDIR /app/backend
 
 EXPOSE 8000
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# Migrations puis seed (idempotent — upsert, cf. seed_data.py) à chaque
+# démarrage du conteneur, pour ne jamais redéployer avec une base vide ou
+# désynchronisée du code comme lors du tout premier déploiement Render.
+CMD alembic upgrade head && python -m app.seed.seed_data && uvicorn app.main:app --host 0.0.0.0 --port 8000
