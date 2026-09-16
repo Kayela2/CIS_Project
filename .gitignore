@@ -1,0 +1,18 @@
+# Backend
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.env
+backend/media/
+backend/*.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env*.local
+frontend/vite-dev.log
+
+# Éditeurs / OS
+.vscode/
+.DS_Store
+Thumbs.db

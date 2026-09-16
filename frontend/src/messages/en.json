@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "accueil": "Home",
+    "aPropos": "About",
+    "domaines": "Our areas",
+    "projets": "Projects",
+    "publications": "Publications",
+    "actualites": "News",
+    "ressources": "Resources",
+    "contact": "Contact",
+    "rejoindre": "Join us"
+  },
+  "home": {
+    "heroTitle": "Research, data and development in Cameroon",
+    "heroSubtitle": "Challenges Initiative Solutions (CIS) designs, evaluates and implements development and research projects in Cameroon.",
+    "ctaProjets": "Discover our projects",
+    "ctaContact": "Contact us",
+    "domainesTitle": "Our areas of intervention",
+    "projetPhareLabel": "Flagship project",
+    "publicationsTitle": "Latest publications",
+    "actualitesTitle": "News",
+    "partenairesTitle": "Our partners",
+    "newsletterTitle": "Stay informed of our work"
+  },
+  "footer": {
+    "navigation": "Navigation",
+    "coordonnees": "Contact details",
+    "mentionsLegales": "Legal notice",
+    "politiqueConfidentialite": "Privacy policy"
+  }
+}

@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+/* Palette sobre à 2-3 teintes max (§9.1 du cahier des charges) — bleu
+   institutionnel CIS repris des maquettes, jaune comme unique accent d'action.
+   Tailwind v4 génère automatiquement bg-cis-blue / text-cis-accent / etc. à
+   partir de ces tokens @theme. */
+@theme {
+  --color-cis-blue: #0f2f52;
+  --color-cis-blueLight: #dbe6f2;
+  --color-cis-accent: #f2b705;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #1a1a1a;
+}
+
+/* Respecte les préférences d'accessibilité — désactive les animations pour
+   les utilisateurs qui ont demandé une réduction des mouvements. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

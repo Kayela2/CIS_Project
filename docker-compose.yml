@@ -1,0 +1,48 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: cis
+      POSTGRES_PASSWORD: cis
+      POSTGRES_DB: cis
+    ports:
+      # 55432 côté hôte : cette machine a DEUX services PostgreSQL natifs déjà
+      # installés (postgresql-x64-16 sur 5432, postgresql-x64-18 sur 5433),
+      # d'où un port volontairement inhabituel. Le port interne au réseau
+      # Docker (utilisé par le service backend ci-dessous) reste 5432.
+      - "55432:5432"
+    volumes:
+      - cis_db_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg2://cis:cis@db:5432/cis
+      FRONTEND_URL: http://localhost:3000
+    depends_on:
+      - db
+    volumes:
+      - ./backend:/app
+      - cis_media:/app/media
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      VITE_API_URL: http://localhost:8000
+    depends_on:
+      - backend
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    command: npm run dev -- --host
+
+volumes:
+  cis_db_data:
+  cis_media:
