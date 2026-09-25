@@ -256,7 +256,10 @@ LIVRABLE_EDSC = {
     "type": TypeLivrable.MODELE,
     "url": "https://u6atyzhsm9q66pbc6ilqit.streamlit.app/",
     "niveau_acces": NiveauAcces.PUBLIC,
-    "etat": EtatLivrable.ACTIF,
+    # ACTIF -> ARCHIVE : masque temporairement les liens d'application côté
+    # site public (le CIS veut revoir lesquels afficher) sans perdre les
+    # données. Remettre EtatLivrable.ACTIF pour les republier.
+    "etat": EtatLivrable.ARCHIVE,
 }
 
 # Trois autres projets réels de science des données, chacun avec son outil en
@@ -291,7 +294,10 @@ AUTRES_PROJETS_DONNEES = [
             "type": TypeLivrable.OUTIL_CALCUL,
             "url": "https://tata-povml.streamlit.app/",
             "niveau_acces": NiveauAcces.PUBLIC,
-            "etat": EtatLivrable.ACTIF,
+            # ACTIF -> ARCHIVE : masque temporairement les liens d'application côté
+    # site public (le CIS veut revoir lesquels afficher) sans perdre les
+    # données. Remettre EtatLivrable.ACTIF pour les republier.
+    "etat": EtatLivrable.ARCHIVE,
         },
     },
     {
@@ -323,7 +329,10 @@ AUTRES_PROJETS_DONNEES = [
             "type": TypeLivrable.TABLEAU_DE_BORD,
             "url": "https://francine.shinyapps.io/odd3_dashboard/",
             "niveau_acces": NiveauAcces.PUBLIC,
-            "etat": EtatLivrable.ACTIF,
+            # ACTIF -> ARCHIVE : masque temporairement les liens d'application côté
+    # site public (le CIS veut revoir lesquels afficher) sans perdre les
+    # données. Remettre EtatLivrable.ACTIF pour les republier.
+    "etat": EtatLivrable.ARCHIVE,
         },
     },
     {
@@ -355,7 +364,10 @@ AUTRES_PROJETS_DONNEES = [
             "type": TypeLivrable.MODELE,
             "url": "https://macgpt-congenial-winner.streamlit.app/?page=Predict",
             "niveau_acces": NiveauAcces.PUBLIC,
-            "etat": EtatLivrable.ACTIF,
+            # ACTIF -> ARCHIVE : masque temporairement les liens d'application côté
+    # site public (le CIS veut revoir lesquels afficher) sans perdre les
+    # données. Remettre EtatLivrable.ACTIF pour les republier.
+    "etat": EtatLivrable.ARCHIVE,
         },
     },
     {
@@ -388,7 +400,10 @@ AUTRES_PROJETS_DONNEES = [
             "type": TypeLivrable.MODELE,
             "url": "https://hearth-edsc-prediction-d-avoir-des.onrender.com",
             "niveau_acces": NiveauAcces.PUBLIC,
-            "etat": EtatLivrable.ACTIF,
+            # ACTIF -> ARCHIVE : masque temporairement les liens d'application côté
+    # site public (le CIS veut revoir lesquels afficher) sans perdre les
+    # données. Remettre EtatLivrable.ACTIF pour les republier.
+    "etat": EtatLivrable.ARCHIVE,
         },
     },
 ]
