@@ -144,8 +144,8 @@ export default function ContactPage() {
             </div>
             <div className="flex gap-3">
               <Mail size={20} className="mt-0.5 shrink-0 text-cis-blue" />
-              <a href="mailto:contact@challengesinitiative.org" className="text-sm text-slate-700 hover:text-cis-blue">
-                contact@challengesinitiative.org
+              <a href="mailto:challengesinitiative@gmail.com" className="text-sm text-slate-700 hover:text-cis-blue">
+                challengesinitiative@gmail.com
               </a>
             </div>
           </Card>

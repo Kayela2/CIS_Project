@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     SMTP_PORT: int = 587
     SMTP_USER: str = ""
     SMTP_PASSWORD: str = ""
-    CONTACT_RECIPIENT_EMAIL: str = "contact@challengesinitiative.org"
+    CONTACT_RECIPIENT_EMAIL: str = "challengesinitiative@gmail.com"
 
     MEDIA_ROOT: str = "./media"
     MAX_UPLOAD_MB: int = 10

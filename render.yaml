@@ -1,9 +1,6 @@
-databases:
-  - name: cis-db
-    plan: free
-    databaseName: cis
-    user: cis
-
+# Base de données hébergée sur Neon (gratuit, sans expiration) et non plus sur
+# Render : la base Render gratuite (cis-db) a été supprimée après 30 jours en
+# novembre 2026, ce qui a mis le site en 503.
 services:
   - type: web
     name: cis-site
@@ -13,10 +10,10 @@ services:
     plan: free
     healthCheckPath: /health
     envVars:
+      # URL directe Neon (sans -pooler, avec ?sslmode=require), à saisir dans
+      # le tableau de bord Render, jamais dans le repo.
       - key: DATABASE_URL
-        fromDatabase:
-          name: cis-db
-          property: connectionString
+        sync: false
       - key: SECRET_KEY
         generateValue: true
       - key: FRONTEND_URL

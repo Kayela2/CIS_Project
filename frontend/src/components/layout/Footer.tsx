@@ -45,7 +45,7 @@ export function Footer() {
         <div>
           <p className="font-semibold text-white">{t("coordonnees")}</p>
           <p className="mt-2 text-sm text-slate-300">Quartier Mendong, Yaoundé, Cameroun</p>
-          <p className="text-sm text-slate-300">contact@challengesinitiative.org</p>
+          <p className="text-sm text-slate-300">challengesinitiative@gmail.com</p>
           <p className="text-sm text-slate-300">+237 677 673 665</p>
         </div>
 
